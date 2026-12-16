@@ -1,0 +1,14 @@
+{
+  "name": "autobotai-appsec-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Isolated test fixture for validating dependency vulnerability detection and remediation workflows.",
+  "scripts": {
+    "scan": "trivy fs --scanners vuln ."
+  },
+  "dependencies": {
+    "axios": "0.21.1",
+    "lodash": "4.17.20",
+    "minimist": "1.2.5"
+  }
+}
